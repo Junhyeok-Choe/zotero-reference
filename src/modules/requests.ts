@@ -16,6 +16,7 @@ export default class Requests {
       {
         responseType: responseType,
         headers,
+        // @ts-ignore
         credentials: "include"
       }
     )

@@ -6,29 +6,26 @@
     <html:h2 data-l10n-id="caption-refresh"></html:h2>
     <checkbox native="true" id="__addonRef__-auto-refresh" data-l10n-id="autoRefresh"
       preference="extensions.zotero.__addonRef__.autoRefresh" />
-    <html:div style="
-        display: flex;
-        margin-top: .5em;
-        flex-direction: row;
-        align-items: left;
-        width: 80%;
-      ">
-      <html:input style="
-          width: 100%;
-          margin: auto .5em;
-        " type="text" id="__addonRef__-not-auto-refresh-item-types"
+    <html:div style="display: flex; margin-top: .5em; flex-direction: row; align-items: left; width: 80%;">
+      <html:input style="width: 100%; margin: auto .5em;" type="text" id="__addonRef__-not-auto-refresh-item-types"
         preference="extensions.zotero.__addonRef__.notAutoRefreshItemTypes">
       </html:input>
     </html:div>
   </groupbox>
+
+  <groupbox>
+    <html:h2>Semantic Scholar API</html:h2>
+    <html:div style="display: flex; flex-direction: row; align-items: center; margin-left: .7em;">
+      <html:span style="margin: 4px 0; margin-right: .5em;">API Key:</html:span>
+      <html:input style="flex: 1; margin: auto 0; height: 1em;" type="text" id="__addonRef__-semanticscholar-apikey"
+        preference="extensions.zotero.__addonRef__.semanticscholar.apikey" placeholder="Enter your Semantic Scholar API Key (Optional)">
+      </html:input>
+    </html:div>
+  </groupbox>
+
   <groupbox>
     <html:h2 data-l10n-id="caption-source"></html:h2>
-    <html:div style="
-      display: flex;
-      flex-direction: row;
-      align-items: center;
-      margin-left: .7em;
-    ">
+    <html:div style="display: flex; flex-direction: row; align-items: center; margin-left: .7em;">
       <html:span style="margin: 4px 0;" data-l10n-id="prioritySource-start"></html:span>
       <menulist native="true" style="height: 1.5em; margin: auto .5em;" id="__addonRef__-priority-source"
         preference="extensions.zotero.__addonRef__.prioritySource">
@@ -39,12 +36,7 @@
       </menulist>
       <html:span style="margin: 4px 0;" data-l10n-id="prioritySource-end"></html:span>
     </html:div>
-    <html:div style="
-      display: flex;
-      flex-direction: row;
-      align-items: center;
-      margin-left: .7em;
-    ">
+    <html:div style="display: flex; flex-direction: row; align-items: center; margin-left: .7em;">
       <html:span style="margin: 4px 0; margin-right: .5em;" data-l10n-id="preLoadingPageNum-start"></html:span>
       <html:input style="width: 2em; margin: auto 0; height: 1em;" type="text" id="__addonRef__-min-pre-load-page-num"
         preference="extensions.zotero.__addonRef__.preLoadingPageNum">
@@ -52,6 +44,7 @@
       <html:span style="margin: 4px 0; margin-left: .5em;" data-l10n-id="preLoadingPageNum-end"></html:span>
     </html:div>
   </groupbox>
+  
   <groupbox>
     <html:h2 data-l10n-id="caption-tip"></html:h2>
     <hbox style="margin: 4px 0;margin-left: .7em;">
@@ -64,10 +57,7 @@
         preference="extensions.zotero.__addonRef__.tipTitleColor">
       </html:input>
     </hbox>
-    <html:div style="
-      display: flex;
-      flex-direction: row;
-    ">
+    <html:div style="display: flex; flex-direction: row;">
       <checkbox native="true" id="__addonRef__-is-show-tip" data-l10n-id="isShowTip-start"
         preference="extensions.zotero.__addonRef__.isShowTip" style="margin-right: .5em;"/>
       <html:input style="width: 4em; margin: auto 0; height: 1em;" type="text"
@@ -88,13 +78,13 @@
     <hbox style="margin: 4px 0;margin-left: .7em;">
       <html:span style="margin: auto 0;margin-right: .5em;" data-l10n-id="removeTipAfterMillisecond-start"></html:span>
       <html:input style="width: 4em; margin: auto 0; height: 1em;" type="text"
-        id="__addonRef__-remove-tip-after-millisecond"
+        id="__addonRef__-remove-tip-after-millisecond-2"
         preference="extensions.zotero.__addonRef__.removeTipAfterMillisecond">
       </html:input>
-      <html:span style="margin: auto 0; margin-left: .5em;" data-l10n-id="removeTipAfterMillisecond-end">
-      </html:span>
+      <html:span style="margin: auto 0; margin-left: .5em;" data-l10n-id="removeTipAfterMillisecond-end"></html:span>
     </hbox>
   </groupbox>
+
   <groupbox>
     <html:h2 data-l10n-id="caption-related"></html:h2>
     <checkbox native="true" id="__addonRef__-loading-related" data-l10n-id="loadingRelated"

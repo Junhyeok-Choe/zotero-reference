@@ -1,5 +1,6 @@
 import Requests from "./requests";
 import { config } from "../../package.json";
+import { getString } from "../utils/locale";
 
 import Views from "./views";
 import TipUI from "./tip";
@@ -222,11 +223,9 @@ export default class ConnectedPapers {
                 },
                 {
                   tag: "span",
-                  styles: {
-                    lineHeight: "2em"
-                  },
+                  styles: { lineHeight: "2em" },
                   properties: {
-                    innerText: "Add Origin",
+                    innerText: getString("connectedpapers-add-origin"), // "Add Origin" -> getString(...)
                   }
                 }
               ],
@@ -235,7 +234,7 @@ export default class ConnectedPapers {
                   type: "click",
                   listener: async () => {
                     const item = ZoteroPane.getSelectedItems()[0]
-                    const popupWin = new ztoolkit.ProgressWindow("Add Origin", {closeTime: -1})
+                    const popupWin = new ztoolkit.ProgressWindow(getString("connectedpapers-add-origin-title"), {closeTime: -1})
                       .createLine({ text: item.getField("title") as string, type: "connectedpapers" })
                       .show()
                     let info: ItemInfo = {
@@ -294,11 +293,9 @@ export default class ConnectedPapers {
                 },
                 {
                   tag: "span",
-                  styles: {
-                    lineHeight: "2em"
-                  },
+                  styles: { lineHeight: "2em" },
                   properties: {
-                    innerText: "Remove Origin",
+                    innerText: getString("connectedpapers-remove-origin"), // "Remove Origin" -> getString(...)
                   }
                 }
               ],
@@ -352,11 +349,9 @@ export default class ConnectedPapers {
             },
             {
               tag: "span",
-              styles: {
-                lineHeight: "2em",
-              },
+              styles: { lineHeight: "2em" },
               properties: {
-                innerText: "Build Graph"
+                innerText: getString("connectedpapers-build-graph") // "Build Graph" -> getString(...)
               }
             }
           ],
@@ -458,7 +453,7 @@ export default class ConnectedPapers {
               id: "prior-works",
               classList: ["filter-button"],
               properties: {
-                innerText: "Prior Works"
+                innerText: getString("connectedpapers-prior-works") // "Prior Works" -> getString(...)
               },
               listeners: [
                 {
@@ -497,7 +492,7 @@ export default class ConnectedPapers {
                 activate: "false"
               },
               properties: {
-                innerText: "Derivative Works"
+                innerText: getString("connectedpapers-derivative-works") // "Derivative Works" -> getString(...)
               },
               listeners: [
                 {
